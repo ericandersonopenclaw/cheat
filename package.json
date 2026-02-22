@@ -1,0 +1,12 @@
+{
+  "name": "cheat",
+  "version": "0.1.0",
+  "description": "Command cheat sheet manager CLI",
+  "bin": {
+    "cheat": "./cheat.js"
+  },
+  "main": "cheat.js",
+  "keywords": ["cheat", "cli", "commands", "notes"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
